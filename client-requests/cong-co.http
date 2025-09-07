@@ -1,0 +1,15 @@
+### Test volume API (chị Lan ví dụ)
+POST http://localhost:3000/v1/volume
+Content-Type: application/json
+
+{
+  "stage": "hypertrophy",
+  "gender": "female",
+  "weightKg": 48,
+  "heightCm": 154,
+  "experienceYears": 1,
+  "ageYears": 21,
+  "nutrition": "iso_or_surplus_good",
+  "sleepHours": 8,
+  "stress": "low"
+}
